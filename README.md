@@ -13,4 +13,4 @@
 | [Meme Factory](https://github.com/K0rzet/meme-factory-front) · [API](https://github.com/K0rzet/meme-factory-back) | Сдача, возврат на доработку и приёмка задания. Автономный пример на вымышленных данных не требует Telegram или кошелька. |
 | [Scribble](https://github.com/K0rzet/scribble-client) · [сервер](https://github.com/K0rzet/scribble-server) | Комнаты и игровые раунды на Socket.IO. В README есть запись раунда в двух окнах. |
 
-[Каталог проектов](https://github.com/K0rzet/web-portfolio) · [Fruit Orbit на itch.io](https://k0rzet.itch.io/fruit-orbit)
+[Fruit Orbit на itch.io](https://k0rzet.itch.io/fruit-orbit)
